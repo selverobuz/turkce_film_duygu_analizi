@@ -1,0 +1,7 @@
+torch
+transformers
+gradio
+accelerate
+sentencepiece
+scikit-learn
+pandas

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (dataset GitHub'a gitmeyecek)
+data/*.csv
+data/*.zip
+
+# Model & training outputs
+bert_results/
+model/
